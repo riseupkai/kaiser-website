@@ -1,0 +1,10 @@
+
+body { font-family: Arial; padding: 20px; background: #fafafa; }
+header { text-align: center; padding: 120px 20px; }
+.fade { animation: fadeIn 2s ease; font-size: 40px; }
+.slide { animation: slideUp 1.5s ease; font-size: 20px; }
+.thumb { width: 100%; border-radius: 8px; }
+.gallery { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; }
+.btn, .btn-outline { padding: 10px 22px; margin: 6px; display: inline-block; }
+@keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+@keyframes slideUp { from {transform: translateY(20px); opacity:0;} to {transform: translateY(0); opacity:1;} }
